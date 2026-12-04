@@ -1,8 +1,9 @@
-# 👋 Hi, I'm Garrett
+# Hi, I'm Garrett 👋
 
-I'm a software engineer currently focused on building health science research tools for collecting and analyzing clinical recordings (HealthPAL) and passive sensing mobile applications and ecological momentary assessments (MoodTriggers) based in Lebanon, NH. 
+📍 Lebanon, NH
 
-I'm also working on logistical productivity tools for capturing, analyzing, and billing landworks operations like snow removal, lawn mowing, and related activities. This product will be launching to the public by March 2027.
+🔬 I'm a software engineer building health research tools: recording clinical visits, capturing passive sensing data on mobile, delivering timely surveys, and managing the studies behind them.
 
-## Contact
-[LinkedIn](https://www.linkedin.com/in/garrett-badeau-48288699/) · [garrettbadeau.com](https://garrettbadeau.com)
+🚜 On the side, I'm building an app for managing landworks operations: capturing, analyzing, and billing work like snow removal and lawn mowing. Launching in early 2027.
+
+[garrettbadeau.com](https://garrettbadeau.com) · [LinkedIn](https://www.linkedin.com/in/garrett-badeau-48288699/)
